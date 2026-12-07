@@ -163,4 +163,4 @@ if (require.main === module) {
   process.on('SIGTERM', shutdown);
 }
 
-module.exports = { createApp };
+module.exports = { createApp, renderBlogExport };
