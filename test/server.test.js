@@ -28,6 +28,25 @@ test('lista publicações iniciais persistidas no banco', async () => {
   assert.ok(posts.every((post) => post.id && post.title && post.created_at));
 });
 
+test('exporta todas as publicações como HTML completo e seguro para leitura offline', async () => {
+  app.locals.db.prepare(`
+    INSERT INTO posts (title, excerpt, content, category, author, cover)
+    VALUES (?, ?, ?, ?, ?, ?)
+  `).run('<script>alert(1)</script>', 'Resumo especial', 'Conteúdo completo.', 'Guias', 'Samuel Locatelli', '');
+
+  const response = await fetch(`${baseUrl}/api/export`);
+  const html = await response.text();
+
+  assert.equal(response.status, 200);
+  assert.match(response.headers.get('content-type'), /text\/html/);
+  assert.match(response.headers.get('content-disposition'), /attachment; filename="hq-e-hype\.html"/);
+  assert.match(html, /O que faz uma boa história de super-herói\?/);
+  assert.match(html, /No fim, a pergunta que fica/);
+  assert.match(html, /&lt;script&gt;alert\(1\)&lt;\/script&gt;/);
+  assert.doesNotMatch(html, /<script>alert\(1\)<\/script>/);
+  assert.doesNotMatch(html, /<script\b/i);
+});
+
 test('cria publicação e permite consultá-la pelo identificador', async () => {
   const response = await fetch(`${baseUrl}/api/posts`, {
     method: 'POST',

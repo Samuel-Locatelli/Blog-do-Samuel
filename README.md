@@ -21,6 +21,7 @@ Abra [http://localhost:3000](http://localhost:3000). As publicações são salva
 - `GET /api/posts` — lista as publicações.
 - `GET /api/posts/:id` — consulta uma publicação.
 - `POST /api/posts` — cria uma publicação com `title`, `excerpt`, `content` e `category`; `cover` é opcional.
+- `GET /api/export` — baixa um único arquivo HTML com todas as publicações para leitura offline.
 
 Categorias disponíveis: `Quadrinhos`, `Cinema`, `Guias`, `Opinião` e `Dicas`.
 

@@ -97,6 +97,8 @@ h1 { font: 600 clamp(24px, 3vw, 31px)/1.2 var(--font-display); letter-spacing: -
 .halftone { background-image: radial-gradient(#fff 1px, transparent 1.2px); background-size: 7px 7px; bottom: 15px; height: 68px; opacity: .13; position: absolute; right: 15px; transform: rotate(-8deg); width: 110px; }
 .posts-section { margin-top: 40px; }
 .posts-heading { margin-bottom: 13px; }
+.posts-actions { align-items: center; display: flex; gap: 18px; }
+.export-link { color: #ff918c; }
 .post-count { background: #242128; border: 1px solid #35313a; border-radius: 4px; color: #a7a1ab; font: 500 9px var(--font-body); margin-left: 4px; padding: 3px 6px; vertical-align: 2px; }
 .view-all { background: transparent; border: 0; color: #aaa4af; cursor: pointer; font-size: 10px; padding: 5px 0; }
 .view-all:hover { color: white; }
