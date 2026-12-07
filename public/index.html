@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111014">
+    <meta name="description" content="Quadrinhos, cinema e cultura de super-heróis — uma leitura fora da caixa.">
+    <title>HQ &amp; Hype — Histórias que vão além dos quadrinhos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/styles.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-shell">
+      <aside class="sidebar" aria-label="Navegação principal">
+        <a class="brand" href="#" aria-label="HQ e Hype — início">
+          <span class="brand-mark" aria-hidden="true">HQ<span>+</span></span>
+          <span class="brand-name">HQ <span>&amp;</span> HYPE</span>
+        </a>
+        <p class="sidebar-label">O seu universo</p>
+        <nav class="side-nav">
+          <a class="nav-link is-active" href="#inicio"><span class="nav-icon" aria-hidden="true">⌂</span> Início</a>
+          <a class="nav-link" href="#publicacoes"><span class="nav-icon" aria-hidden="true">▤</span> Publicações</a>
+          <a class="nav-link" href="#sobre"><span class="nav-icon" aria-hidden="true">✳</span> Sobre o blog</a>
+        </nav>
+        <div class="sidebar-rule"></div>
+        <p class="sidebar-label">Explore por tema</p>
+        <nav class="topic-nav" aria-label="Categorias">
+          <button class="topic-link" data-category="Quadrinhos"><span class="topic-dot dot-red"></span> Quadrinhos</button>
+          <button class="topic-link" data-category="Cinema"><span class="topic-dot dot-blue"></span> Cinema</button>
+          <button class="topic-link" data-category="Guias"><span class="topic-dot dot-yellow"></span> Guias</button>
+          <button class="topic-link" data-category="Opinião"><span class="topic-dot dot-purple"></span> Opinião</button>
+          <button class="topic-link" data-category="Dicas"><span class="topic-dot dot-green"></span> Dicas</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="sidebar-callout">
+            <span class="callout-star" aria-hidden="true">✦</span>
+            <p>Grandes histórias começam com uma boa pergunta.</p>
+            <span class="callout-caption">UMA LEITURA FORA DA CAIXA.</span>
+          </div>
+          <div class="profile">
+            <div class="avatar" aria-hidden="true">SL</div>
+            <div><strong>Samuel Locatelli</strong><span>Editor &amp; fã de HQs</span></div>
+            <span class="profile-more" aria-hidden="true">···</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content" id="inicio">
+        <header class="topbar">
+          <div class="breadcrumb"><span>O seu universo</span><span class="breadcrumb-separator">/</span><strong>Início</strong></div>
+          <div class="topbar-actions">
+            <label class="search-box">
+              <span class="search-icon" aria-hidden="true">⌕</span>
+              <input id="search-input" type="search" placeholder="Buscar histórias..." aria-label="Buscar publicações">
+              <kbd>/</kbd>
+            </label>
+            <button class="write-button" id="open-editor" type="button"><span aria-hidden="true">＋</span> Nova publicação</button>
+          </div>
+        </header>
+
+        <div class="content-wrap">
+          <section class="welcome-row">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-star">✳</span> <span id="today-date"></span></p>
+              <h1>Olá, fã de boas histórias <span class="wave" aria-hidden="true">✦</span></h1>
+              <p class="welcome-subtitle">Seu ponto de encontro para tudo que acontece no universo dos heróis.</p>
+            </div>
+            <div class="issue-stamp"><span>EDIÇÃO</span><strong>001</strong><span id="issue-year"></span></div>
+          </section>
+
+          <section class="featured-section" aria-labelledby="featured-heading">
+            <div class="section-heading feature-heading">
+              <div><span class="section-kicker">EM DESTAQUE</span><h2 id="featured-heading">A história da semana</h2></div>
+              <span class="feature-counter"><span></span> ESCOLHA DO EDITOR</span>
+            </div>
+            <button class="featured-card" id="featured-card" type="button" aria-label="Ler publicação em destaque">
+              <span class="feature-image"></span>
+              <span class="feature-scrim"></span>
+              <span class="feature-copy">
+                <span class="category-pill" id="featured-category">QUADRINHOS</span>
+                <strong id="featured-title">O que faz uma boa história de super-herói?</strong>
+                <span class="featured-excerpt" id="featured-excerpt">Poderes impressionam. Mas são as escolhas difíceis que fazem a gente ficar até a última página.</span>
+                <span class="featured-meta"><span class="feature-author-avatar">SL</span><span>Samuel Locatelli</span><span class="meta-dot">·</span><span id="featured-date">09 dez, 2025</span><span class="meta-dot">·</span><span>6 min de leitura</span><span class="read-feature">Ler história <span aria-hidden="true">↗</span></span></span>
+              </span>
+              <span class="issue-decoration" aria-hidden="true">HQ<br>01</span>
+              <span class="halftone" aria-hidden="true"></span>
+            </button>
+          </section>
+
+          <section class="posts-section" id="publicacoes" aria-labelledby="posts-heading">
+            <div class="section-heading posts-heading">
+              <div><span class="section-kicker">DO NOSSO ARQUIVO</span><h2 id="posts-heading">Últimas publicações <span class="post-count" id="post-count">06</span></h2></div>
+              <button class="view-all" id="clear-filters" type="button">Ver todas <span aria-hidden="true">→</span></button>
+            </div>
+            <div class="filter-row">
+              <button class="filter-chip is-selected" data-category="Todos" type="button">Tudo <span id="all-count">06</span></button>
+              <button class="filter-chip" data-category="Quadrinhos" type="button">Quadrinhos</button>
+              <button class="filter-chip" data-category="Cinema" type="button">Cinema</button>
+              <button class="filter-chip" data-category="Guias" type="button">Guias</button>
+              <button class="filter-chip" data-category="Opinião" type="button">Opinião</button>
+              <button class="filter-chip" data-category="Dicas" type="button">Dicas</button>
+            </div>
+            <div class="posts-grid" id="posts-grid" aria-live="polite"></div>
+            <p class="empty-state" id="empty-state" hidden>Nenhuma publicação encontrada. Tente outra busca ou categoria.</p>
+          </section>
+
+          <section class="editor-section" id="editor" hidden aria-labelledby="editor-heading">
+            <div class="section-heading"><div><span class="section-kicker">NOSSA PRÓXIMA EDIÇÃO</span><h2 id="editor-heading">Criar publicação</h2></div><button class="close-editor" id="close-editor" type="button" aria-label="Fechar formulário">×</button></div>
+            <form class="editor-form" id="post-form">
+              <label>Título da publicação<input name="title" maxlength="120" placeholder="Ex.: A jornada dos heróis que erram" required></label>
+              <label>Resumo<textarea name="excerpt" maxlength="220" rows="2" placeholder="Uma frase para despertar a curiosidade..." required></textarea></label>
+              <div class="form-row">
+                <label>Categoria<select name="category" required><option value="">Escolha uma categoria</option><option>Quadrinhos</option><option>Cinema</option><option>Guias</option><option>Opinião</option><option>Dicas</option></select></label>
+                <label>Imagem de capa (URL)<input name="cover" type="url" placeholder="https://..."></label>
+              </div>
+              <label>Conteúdo<textarea name="content" rows="8" placeholder="Escreva sua história..." required></textarea></label>
+              <div class="form-footer"><p>Revise o texto antes de publicar. Sua história será salva no arquivo.</p><button class="write-button" type="submit"><span aria-hidden="true">✦</span> Publicar história</button></div>
+            </form>
+          </section>
+
+          <section class="about-section" id="sobre">
+            <span class="about-mark" aria-hidden="true">HQ</span>
+            <div><span class="section-kicker">SOBRE O PROJETO</span><h2>Um cantinho para quem nunca parou de imaginar.</h2><p>HQ &amp; Hype é um blog independente feito por Samuel para conversar sobre quadrinhos, filmes e as histórias que inspiram a gente. Chegue mais — a próxima aventura começa aqui.</p></div>
+            <span class="about-spark" aria-hidden="true">✳</span>
+          </section>
+          <footer class="site-footer"><span>© <span id="copyright-year"></span> HQ &amp; Hype</span><span>Feito por quem ainda lê até depois dos créditos <span aria-hidden="true">✦</span></span></footer>
+        </div>
+      </main>
+    </div>
+
+    <dialog class="article-dialog" id="article-dialog" aria-labelledby="dialog-title">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="Fechar artigo">×</button>
+      <div class="dialog-cover" id="dialog-cover"></div>
+      <article class="dialog-article">
+        <span class="category-pill dialog-category" id="dialog-category"></span>
+        <h2 id="dialog-title"></h2>
+        <div class="dialog-meta"><span class="feature-author-avatar">SL</span><span>Samuel Locatelli</span><span class="meta-dot">·</span><span id="dialog-date"></span></div>
+        <p class="dialog-excerpt" id="dialog-excerpt"></p>
+        <div class="dialog-content" id="dialog-content"></div>
+      </article>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
